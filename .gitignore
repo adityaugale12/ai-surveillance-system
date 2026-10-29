@@ -1,0 +1,12 @@
+
+.env
+.env.*
+!.env.example
+
+venv/
+plate-env-new/
+__pycache__/
+*.py[cod]
+logs/
+.vscode/
+app.log
